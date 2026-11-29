@@ -16,11 +16,11 @@ By default the application listens on 127.0.0.1:18080.
 ## Installation
 
 ```
-bash <(curl -Ls https://raw.githubusercontent.com/Thiyansa/Opera-Proxy/refs/heads/main/install/setup.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/Thiyansa/Opera-Proxy/main/install/setup.sh)
 ```
 
 ```
-wget -qO- https://raw.githubusercontent.com/Thiyansa/Opera-Proxy/refs/heads/main/install/setup.sh | bash
+wget -qO- https://raw.githubusercontent.com/Thiyansa/Opera-Proxy/main/install/setup.sh | bash
 ```
 
 #### Binaries
